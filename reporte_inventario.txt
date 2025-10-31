@@ -1,0 +1,4 @@
+Nombre	Precio	Valor Inventario
+Laptop	$3500	$10500
+Celular	$1800	$27000
+Audífonos	$300	$6000
